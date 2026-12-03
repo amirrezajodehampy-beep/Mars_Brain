@@ -1,0 +1,51 @@
+[
+  {
+    "ended_at": "2026-12-03T12:15:52.612003+00:00",
+    "events": [],
+    "mission_id": "MB-27AF4CAF8D",
+    "reason": "All mission tasks completed",
+    "samples_collected": 1,
+    "seed": 42,
+    "started_at": "2026-12-03T12:15:50.795093+00:00",
+    "status": "completed",
+    "tasks": [
+      {
+        "attempts": 0,
+        "kind": "navigate",
+        "status": "completed",
+        "target": {
+          "x": 6,
+          "y": 2
+        }
+      },
+      {
+        "attempts": 0,
+        "kind": "collect",
+        "status": "completed",
+        "target": {
+          "x": 6,
+          "y": 2
+        }
+      },
+      {
+        "attempts": 0,
+        "kind": "return",
+        "status": "completed",
+        "target": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "attempts": 0,
+        "kind": "recharge",
+        "status": "completed",
+        "target": {
+          "x": 0,
+          "y": 0
+        }
+      }
+    ],
+    "ticks": 23
+  }
+]
